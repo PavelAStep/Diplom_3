@@ -1,0 +1,11 @@
+ru/yandex/Stellarburgers/pageObject/ProfilePage.class
+org/example/Main.class
+Api/User.class
+ru/yandex/Stellarburgers/pageObject/RegistrationPage.class
+Api/UserGenerator.class
+ru/yandex/Stellarburgers/pageObject/ForgotPassPage.class
+Api/UserApi.class
+ru/yandex/Stellarburgers/pageObject/MainPage.class
+Api/ApiUrls.class
+ru/yandex/Stellarburgers/pageObject/LoginPage.class
+Api/User$UserBuilder.class
